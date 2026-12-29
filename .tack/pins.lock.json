@@ -1,0 +1,53 @@
+{
+  "$declared": {
+    "flake-utils": "github:numtide/flake-utils",
+    "go": "https://go.dev/dl/go{version}.src.tar.gz",
+    "headscale": "github:juanfont/headscale/release-branch/0.30",
+    "kranix": "github:kradalby/kranix",
+    "nixpkgs": "github:NixOS/nixpkgs/nixpkgs-unstable"
+  },
+  "flake-utils": {
+    "type": "github",
+    "owner": "numtide",
+    "repo": "flake-utils",
+    "rev": "cd489559845d81f673a12885576016c65cbe9363",
+    "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
+    "lastModified": 1794427683,
+    "public": true
+  },
+  "go": {
+    "type": "fixed",
+    "url": "https://go.dev/dl/go1.27.5.src.tar.gz",
+    "sha256": "sha256-cri6xmlmaxpycG8HA7q/iTbzFhg6/UzcR5rbKlmzR3k=",
+    "unpack": "tarball",
+    "tag": "go1.27.5",
+    "version": "1.27.5"
+  },
+  "headscale": {
+    "type": "github",
+    "owner": "juanfont",
+    "repo": "headscale",
+    "rev": "69349bdcd3f301592a8c364491109876859ac257",
+    "narHash": "sha256-75o++WGgpz5AYYHUzA+QawHdECn/++IULa5utc/kX0c=",
+    "lastModified": 1797928325,
+    "public": true
+  },
+  "kranix": {
+    "type": "github",
+    "owner": "kradalby",
+    "repo": "kranix",
+    "rev": "4f546f431cce19b5857d5f355ba38f8ed7ae1db0",
+    "narHash": "sha256-8S82JkIxMB0nGQuQQYuEJehCDjjjNT1fTShhTLhZavA=",
+    "lastModified": 1798537595,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
+    "narHash": "sha256-Xzd94Vb2UCVgPn2bCJ3LAsga+oRiIb8/d8sUdNqcZNY=",
+    "lastModified": 1798263493,
+    "public": true
+  }
+}
