@@ -11,7 +11,7 @@ buildGoModule {
       (lib.fileset.fileFilter (f: f.hasExt "go") ./.)
     ];
   };
-  vendorHash = "sha256-IRwuN0PLtnVDgXnGg07jh7dj3gDDIU1AggpHWpHt1ao=";
+  vendorHash = "sha256-Hd9KWMlMczg/fhZmMs+Iaff8NkwuvMRsJ6otSCGfHtk=";
   subPackages = [ "cmd/mcp-gate" ];
   env.CGO_ENABLED = "0";
   # The tests are a check of their own.

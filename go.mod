@@ -1,13 +1,13 @@
 module github.com/kradalby/mcp-gate
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/kradalby/kra v0.0.0-20261226114049-fcbfd69574f4
 	github.com/peterbourgon/ff/v4 v4.0.0-beta.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
-	tailscale.com v1.106.7
+	tailscale.com v1.106.8
 )
 
 require (
