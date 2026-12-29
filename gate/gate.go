@@ -153,10 +153,18 @@ func (g *Gate) count(log *slog.Logger, group, outcome string) {
 	log.Info(outcome, "group", group)
 }
 
-// forward lifts the server's timeouts, which would cut a long call or stream.
+// forward lets a call or stream run for as long as the hub takes.
 func (g *Gate) forward(w http.ResponseWriter, r *http.Request) {
 	rc := http.NewResponseController(w)
-	if err := errors.Join(rc.SetReadDeadline(time.Time{}), rc.SetWriteDeadline(time.Time{})); err != nil {
+
+	err := errors.Join(
+		rc.SetReadDeadline(time.Time{}),
+		rc.SetWriteDeadline(time.Time{}),
+		// Else the server closes the request body at the first byte of the
+		// answer. The proxy may still be reading it, and then drops the hub.
+		rc.EnableFullDuplex(),
+	)
+	if err != nil {
 		g.log.Warn("long calls may be cut", "err", err)
 	}
 
